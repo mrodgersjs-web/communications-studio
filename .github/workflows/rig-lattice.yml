@@ -1,8 +1,9 @@
 name: rig-lattice
+# Manual only: the rig-lattice scorer is not installable yet, so running on every push
+# only produced a skipped run that shadowed the real CI runs. Re-enable push triggers
+# together with RIG_LATTICE_ENABLED once `pip install rig-lattice` works.
 on:
-  push:
-    branches: ["**"]
-  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read

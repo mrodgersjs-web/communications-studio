@@ -5,6 +5,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [11.1.0] - 2026-10-19
 
+- This commit makes `.github/workflows/rig-lattice.yml` manual-only (`workflow_dispatch`), because its scorer is not installable and the always-skipped run on every push was being read as the latest CI result.
+
 Polish wave (2026-10-19, same day, this commit): `.github/CODEOWNERS`
 (`* @mrodgersjs-web`) and `.github/copilot-instructions.md` were added,
 `timeout-minutes: 15` was added to every job in `.github/workflows/ci.yml`,
